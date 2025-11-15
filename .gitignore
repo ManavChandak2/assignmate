@@ -1,0 +1,22 @@
+# Java / Maven
+target/
+*.class
+*.jar
+*.war
+/.idea/
+/*.iml
+
+# Spring boot
+logs/
+uploads/
+
+# Node
+node_modules/
+dist/
+.env
+.DS_Store
+
+# OS
+Thumbs.db
+.DS_Store
+
